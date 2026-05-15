@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #e5e7eb; /* cinza claro */
+  color: #1f2937;
+  line-height: 1.6;
+  padding: 30px 15px;
+}
+
+/* Container principal */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Cabeçalho */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  border-bottom: 3px solid #dbe5f1;
+  padding-bottom: 30px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+/* Foto de perfil */
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #1e5aa8;
+  box-shadow: 0 6px 18px rgba(30, 90, 168, 0.25);
+}
+
+/* Nome */
+.header h1 {
+  font-size: 2.2rem;
+  color: #1e5aa8;
+  margin-bottom: 10px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Informações de contato */
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact p {
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+/* Seções */
+.section {
+  margin-bottom: 32px;
+}
+
+/* Títulos das seções */
+.section h3 {
+  color: #1e5aa8;
+  font-size: 1.35rem;
+  margin-bottom: 15px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #dbe5f1;
+  font-weight: 600;
+}
+
+/* Texto */
+.section p {
+  color: #374151;
+  text-align: justify;
+}
+
+/* Cards (experiência e formação) */
+.card {
+  background: #f8fafc;
+  border-left: 5px solid #1e5aa8;
+  padding: 18px 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+.card h4 {
+  color: #1f2937;
+  font-size: 1.05rem;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.card span {
+  display: block;
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  font-style: italic;
+}
+
+.card p {
+  color: #374151;
+}
+
+/* Listas */
+ul {
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+/* Habilidades */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills span {
+  background: #eaf2ff;
+  color: #1e5aa8;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 1px solid #cdddf7;
+  transition: all 0.2s ease;
+}
+
+.skills span:hover {
+  background: #1e5aa8;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+
+  .container {
+    padding: 25px;
+  }
+
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact {
+    align-items: center;
+  }
+
+  .header h1 {
+    font-size: 1.8rem;
+  }
+
+  .profile-img {
+    width: 130px;
+    height: 130px;
+  }
+
+  .section h3 {
+    font-size: 1.2rem;
+  }
+}
